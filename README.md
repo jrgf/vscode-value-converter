@@ -1,13 +1,13 @@
 # Value Converter — VSCode Extension
 
-Convierte literales numéricos y de texto entre **decimal, hexadecimal, binario y ASCII** directamente en el editor.
+Converts numeric and text literals between **decimal, hexadecimal, binary, and ASCII** directly in the editor.
 
 ---
 
-## Características
+## Features
 
 ### 🔍 Hover Tooltip
-Coloca el cursor sobre cualquier literal y verás un panel con todas las representaciones:
+Hover over any literal to see a panel with all representations:
 
 ```
 | Format        | Value         |
@@ -19,54 +19,54 @@ Coloca el cursor sobre cualquier literal y verás un panel con todas las represe
 ```
 
 ### ⚡ CodeLens
-Encima de cada línea que contiene literales aparece una pista inline:
+An inline hint appears above each line containing literals:
 
 ```
 ⇄ 0xFF  →  dec: 255  |  bin: 0b11111111  |  str: "ÿ"
 const MAX = 0xFF;
 ```
 
-### 🔄 Comando: Convert Selection
-Abre un Quick Pick para **reemplazar** el token seleccionado con cualquier forma:
+### 🔄 Command: Convert Selection
+Opens a Quick Pick to **replace** the selected token with any form:
 
-- Atajo sugerido: `Ctrl+Shift+V` / `Cmd+Shift+V`  
-- O desde Command Palette: `Value Converter: Convert Selection`
+- Suggested shortcut: `Ctrl+Shift+V` / `Cmd+Shift+V`  
+- Or from Command Palette: `Value Converter: Convert Selection`
 
 ---
 
-## Formatos soportados
+## Supported Formats
 
-| Input | Ejemplo |
+| Input | Example |
 |-------|---------|
 | Decimal | `255`, `-42`, `3.14` |
 | Hexadecimal | `0xFF`, `0x1A3C` |
-| Binario | `0b11001010` |
+| Binary | `0b11001010` |
 | String/ASCII | `"hello"`, `'A'` |
 
 ---
 
-## Instalación (desarrollo)
+## Installation (development)
 
 ```bash
-# 1. Instalar dependencias
+# 1. Install dependencies
 pnpm install
 
-# 2. Compilar
+# 2. Compile
 npm run compile
 
-# 3. Abrir en VSCode y presionar F5 para Extension Development Host
+# 3. Open in VSCode and press F5 for Extension Development Host
 ```
 
-## Configuración
+## Configuration
 
-| Setting | Default | Descripción |
+| Setting | Default | Description |
 |---------|---------|-------------|
-| `valueConverter.enableHover` | `true` | Mostrar tooltip de conversión al hacer hover |
-| `valueConverter.enableCodeLens` | `true` | Mostrar hints de CodeLens inline |
+| `valueConverter.enableHover` | `true` | Show conversion tooltip on hover |
+| `valueConverter.enableCodeLens` | `true` | Show inline CodeLens hints |
 
 ---
 
-## Ejemplos rápidos
+## Quick Examples
 
 ```js
 const a = 0b1010;    // hover → dec: 10, hex: 0xA
