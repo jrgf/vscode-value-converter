@@ -1,0 +1,61 @@
+{
+  "name": "value-converter",
+  "displayName": "Value Converter",
+  "description": "Converts variable values between decimal, hexadecimal, binary and ASCII — live as you select.",
+  "version": "0.2.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "valueConverter.openPanel",
+        "title": "Value Converter: Open Panel"
+      },
+      {
+        "command": "valueConverter.convertSelection",
+        "title": "Value Converter: Convert & Replace Selection"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "valueConverter.openPanel",
+        "key": "ctrl+shift+v",
+        "mac": "cmd+shift+v",
+        "when": "editorFocus"
+      }
+    ],
+    "configuration": {
+      "title": "Value Converter",
+      "properties": {
+        "valueConverter.enableHover": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show conversion tooltip on hover over numeric/binary/hex literals."
+        },
+        "valueConverter.enableCodeLens": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show inline CodeLens conversion hints."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "pnpm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "typescript": "^5.3.0"
+  }
+}
