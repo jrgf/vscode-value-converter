@@ -1,12 +1,21 @@
 {
   "name": "value-converter",
   "displayName": "Value Converter",
+  "publisher": "jrgf",
+  "icon": "images/icon.png",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jrgf/vscode-value-converter.git"
+  },
   "description": "Converts variable values between decimal, hexadecimal, binary and ASCII — live as you select.",
   "version": "0.2.0",
   "engines": {
     "vscode": "^1.85.0"
   },
-  "categories": ["Other"],
+  "categories": [
+    "Other"
+  ],
   "activationEvents": [],
   "main": "./out/extension.js",
   "contributes": {
